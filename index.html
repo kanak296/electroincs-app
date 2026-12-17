@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronics App</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; flex-direction: column; font-family: Arial; }
+  nav { display: flex; background: #0f2a4a; }
+  button { flex: 1; padding: 14px; font-size: 16px; background: none; color: white; border: 0; }
+  iframe { flex: 1; border: 0; width: 100%; }
+</style>
+</head>
+<body>
+  <nav>
+    <button onclick="view.src='../electronics-toolkit/'">Toolkit</button>
+    <button onclick="view.src='../boolean-solver/'">Boolean Solver</button>
+  </nav>
+  <iframe id="view" src="../electronics-toolkit/"></iframe>
+</body>
+</html>
